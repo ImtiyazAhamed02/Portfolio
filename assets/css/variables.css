@@ -1,0 +1,163 @@
+/* ============================================================
+   Portfolio — CSS Variables & Theme System
+   Deep Violet — Electric Purple Developer Palette
+   ============================================================ */
+
+/* ─── Google Fonts ────────────────────────────────────────── */
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Unbounded:wght@200..900&display=swap");
+
+/* ─── Dark Theme ─────────────────── */
+:root {
+  --hue: 255;
+
+  /* Backgrounds */
+  --bg-primary: #000000;
+  --bg-secondary: #000000;
+  --bg-tertiary: #050505;
+  
+  /* Modern frosted cards */
+  --bg-card: hsl(240, 8%, 6%);
+  --bg-card-hover: hsla(240, 8%, 6%, 0.8);
+  --bg-glass: rgba(14, 14, 20, 0.50);
+  --bg-glass-border: hsla(var(--hue), 60%, 64%, 0.15);
+  --bg-overlay: rgba(5, 5, 10, 0.90);
+
+  /* Text */
+  --text-primary: hsl(240, 8%, 95%);
+  --text-secondary: hsl(240, 8%, 70%);
+  --text-muted: hsl(240, 8%, 50%);  
+  --text-accent: hsl(var(--hue), 60%, 74%);
+
+  /* Accent / Brand */
+  --accent-primary: hsl(var(--hue), 60%, 64%); 
+  --accent-primary-rgb: 139, 122, 229;
+  --accent-secondary: hsl(var(--hue), 80%, 56%); 
+  --accent-tertiary: hsl(var(--hue), 60%, 56%); 
+  --accent-success: #10B981;
+  --accent-warning: #F59E0B;
+  --accent-danger: #EF4444;
+
+  /* Gradients */
+  --gradient-hero: linear-gradient(135deg, hsl(var(--hue), 60%, 64%) 0%, hsl(var(--hue), 80%, 56%) 100%);
+  --gradient-card: linear-gradient(135deg, hsla(var(--hue), 60%, 64%, 0.1), hsla(var(--hue), 60%, 64%, 0.05));
+  --gradient-text: linear-gradient(135deg, hsl(240, 8%, 95%), hsl(var(--hue), 60%, 64%));
+  --gradient-glow: radial-gradient(circle at center, hsla(var(--hue), 60%, 64%, 0.15) 0%, transparent 70%);
+
+  /* Borders */
+  --border-color: hsla(var(--hue), 60%, 64%, 0.20);
+  --border-accent: hsla(var(--hue), 60%, 64%, 0.55);
+  --border-hover: hsla(var(--hue), 60%, 64%, 0.85);
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.7);
+  --shadow-md: 0 8px 32px rgba(0, 0, 0, 0.75);
+  --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.88);
+  --shadow-glow: 0 0 20px rgba(139, 92, 246, 0.70), 0 0 60px rgba(139, 92, 246, 0.35), 0 0 100px rgba(139, 92, 246, 0.15);
+  --shadow-glow-lg: 0 0 40px rgba(124, 58, 237, 0.80), 0 0 100px rgba(124, 58, 237, 0.40), 0 0 160px rgba(124, 58, 237, 0.20);
+
+  /* Blur */
+  --blur-sm: blur(12px);
+  --blur-md: blur(24px);
+  --blur-lg: blur(40px);
+
+  /* Typography */
+  --font-sans: "Montserrat", sans-serif;
+  --font-display: "Unbounded", sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 48px;
+  --space-2xl: 80px;
+  --space-3xl: 120px;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 30px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.30s ease;
+  --transition-slow: 0.60s ease;
+  --transition-theme: 0.30s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Z-Index Scale */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-fixed: 300;
+  --z-modal: 400;
+  --z-tooltip: 500;
+  --z-overlay: 600;
+
+  /* Navbar */
+  --navbar-height: 72px;
+  --navbar-bg: rgba(7, 7, 15, 0.88);
+
+  /* Particles */
+  --particle-color: #7C3AED;
+
+  /* Cursor */
+  --cursor-size-inner: 6px;
+  --cursor-size-outer: 36px;
+}
+
+/* ─── Light Theme — Soft Lavender ──────────────────────────── */
+[data-theme="light"] {
+  /* Backgrounds */
+  --bg-primary: #F9F7FF;
+  --bg-secondary: #F3F0FF;
+  --bg-tertiary: #EDE9FE;
+  --bg-card: rgba(139, 92, 246, 0.04);
+  --bg-card-hover: rgba(139, 92, 246, 0.08);
+  --bg-glass: rgba(249, 247, 255, 0.90);
+  --bg-glass-border: rgba(139, 92, 246, 0.12);
+  --bg-overlay: rgba(249, 247, 255, 0.95);
+
+  /* Text */
+  --text-primary: #1E1B4B;
+  --text-secondary: #4C1D95;
+  --text-muted: #6D28D9;
+  --text-accent: #7C3AED;
+
+  /* Accent */
+  --accent-primary: #7C3AED;
+  --accent-primary-rgb: 124, 58, 237;
+  --accent-secondary: #6D28D9;
+  --accent-tertiary: #8B5CF6;
+
+  /* Borders */
+  --border-color: rgba(124, 58, 237, 0.20);
+  --border-accent: rgba(124, 58, 237, 0.45);
+  --border-hover: rgba(124, 58, 237, 0.80);
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(109, 40, 217, 0.08);
+  --shadow-md: 0 8px 32px rgba(109, 40, 217, 0.12);
+  --shadow-lg: 0 20px 60px rgba(109, 40, 217, 0.16);
+  --shadow-glow: 0 0 40px rgba(124, 58, 237, 0.30);
+  --shadow-glow-lg: 0 0 80px rgba(109, 40, 217, 0.35);
+
+  /* Navbar */
+  --navbar-bg: rgba(249, 247, 255, 0.95);
+
+  /* Particles */
+  --particle-color: #7C3AED;
+}
+
+/* ─── Scrollbar ───────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-secondary); }
+::-webkit-scrollbar-thumb { background: var(--accent-primary); border-radius: var(--radius-full); }
+::-webkit-scrollbar-thumb:hover { background: var(--accent-secondary); }
+
+/* ─── Selection ───────────────────────────────────────────── */
+::selection {
+  background: rgba(139, 92, 246, 0.35);
+  color: var(--text-primary);
+}

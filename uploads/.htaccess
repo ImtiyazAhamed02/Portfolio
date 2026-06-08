@@ -1,0 +1,11 @@
+# Safely disable script execution without causing Apache 500 errors
+# Forces scripts to download as plain text instead of executing
+AddType text/plain .php .php3 .php4 .php5 .php7 .php8 .phtml .pl .py .jsp .asp .htm .html .shtml .sh .cgi
+
+# Remove PHP handlers
+<FilesMatch "\.(php|phtml|php3|php4|php5|php7|php8|cgi|pl|sh)$">
+    SetHandler default-handler
+</FilesMatch>
+
+# Prevent directory browsing
+Options -Indexes
